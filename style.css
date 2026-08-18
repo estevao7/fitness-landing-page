@@ -1,0 +1,369 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #ffffff;
+    color: #162126;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1100px;
+    width: calc(100% - 28px);
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #ffffff;
+    border-bottom: 1px solid rgba(22, 33, 38, 0.06);
+}
+
+.header-inner {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #0e4a3a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 24px rgba(14, 74, 58, 0.2);
+}
+
+.logo span {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.download-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: #1a7a59;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.download-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(26, 122, 89, 0.2);
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #ffffff 0%, #a3f5dc 100%);
+    padding: 48px 0;
+}
+
+.hero-inner {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    text-align: center;
+}
+
+.hero-copy,
+.hero-visual,
+.hero-points {
+    width: 100%;
+    flex: none;
+}
+
+.hero-copy {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-copy h1 {
+    max-width: 560px;
+    margin: 0;
+    font-size: 2.2rem;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+    font-weight: 500;
+    color: #162126;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-visual img {
+    width: min(100%, 420px);
+    filter: drop-shadow(0 24px 60px rgba(18, 32, 30, 0.12));
+}
+
+.hero-points {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-points ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 260px;
+    align-items: center;
+}
+
+.hero-points li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #162126;
+    padding: 10px 0;
+}
+
+.features {
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-bottom: 64px;
+    align-items: center;
+}
+
+.feature-item-reverse {
+    flex-direction: column-reverse;
+}
+
+.feature-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.feature-image img {
+    width: 100%;
+    max-width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    filter: drop-shadow(0 16px 40px rgba(18, 32, 30, 0.08));
+}
+
+.feature-text {
+    width: 100%;
+}
+
+.feature-text h2 {
+    font-size: 1.6rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+    color: #162126;
+    margin: 0 0 16px 0;
+}
+
+.feature-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #162126;
+    margin: 0;
+    opacity: 0.8;
+}
+
+.cta {
+    padding: 80px 0;
+    background: linear-gradient(180deg, #f7faf8 0%, #ffffff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 180px;
+    height: 56px;
+    padding: 0 40px;
+    border-radius: 999px;
+    background: #1a7a59;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    font-size: 1.1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(26, 122, 89, 0.25);
+}
+
+.cta-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #162126;
+    margin: 0;
+    opacity: 0.7;
+}
+
+.site-footer {
+    background: #ffffff;
+    border-top: 1px solid rgba(22, 33, 38, 0.06);
+    padding: 32px 0;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-inner p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #162126;
+    opacity: 0.6;
+}
+
+@media (min-width: 900px) {
+    .container {
+        width: calc(100% - 48px);
+    }
+
+    .header-inner {
+        min-height: 96px;
+    }
+
+    .logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .logo span {
+        font-size: 2rem;
+    }
+
+    .download-button {
+        min-width: 146px;
+        height: 52px;
+        padding: 0 28px;
+        font-size: 1rem;
+    }
+
+    .hero {
+        padding: 0;
+    }
+
+    .hero-inner {
+        min-height: 90vh;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        text-align: left;
+    }
+
+    .hero-copy,
+    .hero-visual,
+    .hero-points {
+        width: auto;
+        flex: 1;
+    }
+
+    .hero-copy {
+        justify-content: center;
+    }
+
+    .hero-copy h1 {
+        max-width: 420px;
+        font-size: clamp(2.4rem, 3vw, 4rem);
+    }
+
+    .hero-points ul {
+        width: min(100%, 220px);
+        max-width: none;
+        align-items: flex-start;
+    }
+
+    .feature-item {
+        flex-direction: row;
+        align-items: center;
+        gap: 48px;
+        margin-bottom: 80px;
+    }
+
+    .feature-item-reverse {
+        flex-direction: row;
+    }
+
+    .feature-image {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .feature-image img {
+        width: 100%;
+    }
+
+    .feature-text {
+        width: auto;
+        flex: 1;
+    }
+
+    .feature-text h2 {
+        font-size: clamp(1.6rem, 2.5vw, 2rem);
+    }
+
+    .cta-button {
+        min-width: 200px;
+        height: 64px;
+        padding: 0 48px;
+        font-size: 1.15rem;
+    }
+}
